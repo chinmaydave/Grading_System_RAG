@@ -1,0 +1,7 @@
+question_id,answer_quality,sample_answer,tfidf_similarity,concept_coverage,score_signal,expected_result,observed_result,validation_pass,guardrail_flags,confidence_label,human_review_required
+Q6,good,Supervised learning uses labeled training data for predictions.,0.55,1.0,0.865,High similarity expected,High similarity expected,True,answer_length,Medium,True
+Q6,bad,Computers are useful devices in many industries.,0.0,0.0,0.0,Low similarity expected,Low similarity expected,True,answer_length|similarity_threshold|minimum_concept_coverage,Low,True
+Q13,good,Deep learning uses multi-layer neural networks.,0.689,0.75,0.732,High similarity expected,High similarity expected,True,answer_length,Medium,True
+Q13,bad,Databases store information for applications.,0.0,0.0,0.0,Low similarity expected,Low similarity expected,True,answer_length|similarity_threshold|minimum_concept_coverage,Low,True
+Q17,good,CNNs use convolution filters for image feature extraction.,0.114,0.8,0.594,High similarity expected,High similarity expected,True,answer_length|similarity_threshold|outlier_pattern,Low,True
+Q17,bad,RNNs process sequential text data.,0.0,0.0,0.0,Low similarity expected,Low similarity expected,True,answer_length|similarity_threshold|minimum_concept_coverage,Low,True

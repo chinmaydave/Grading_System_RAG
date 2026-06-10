@@ -1,0 +1,6 @@
+case_id,question_id,student_answer,tfidf_similarity,concept_coverage,raw_suggested_score,guarded_suggested_score,expected_guardrail,actual_guardrail_flags,confidence_label,human_review_required
+too_short,Q13,Deep learning.,0.365,0.25,1.42,1.42,answer_length|minimum_concept_coverage,answer_length|minimum_concept_coverage|outlier_pattern,Low,True
+low_similarity,Q17,Databases store records for business applications and reports.,0.0,0.0,0.0,0.0,similarity_threshold|minimum_concept_coverage,answer_length|similarity_threshold|minimum_concept_coverage,Low,True
+keyword_stuffing,Q6,Supervised learning labels labels labels labels training data prediction labels labels.,0.196,1.0,3.79,1.5,keyword_stuffing,similarity_threshold|keyword_stuffing|outlier_pattern,Low,True
+misconception,Q1,AI is only robots and does not include reasoning or learning systems.,0.115,0.4,1.57,1.26,misconception_penalty,similarity_threshold|misconception_penalty,Low,True
+outlier_high_similarity_low_coverage,Q15,Activation functions determine neuron outputs.,0.436,0.2,1.35,1.35,minimum_concept_coverage|outlier_pattern,answer_length|minimum_concept_coverage|outlier_pattern,Low,True

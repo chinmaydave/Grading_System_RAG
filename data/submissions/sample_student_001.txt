@@ -1,0 +1,61 @@
+Student ID: sample_student_001
+
+Q1:
+Artificial Intelligence is the field of creating systems that can reason, learn from data, and make decisions.
+
+Q2:
+An intelligent agent perceives its environment and takes actions to reach a goal.
+
+Q3:
+Narrow AI performs a specific task, while general AI would perform many intellectual tasks like a human.
+
+Q4:
+A knowledge-based system uses facts, rules, and inference to solve problems.
+
+Q5:
+Machine learning is a branch of AI where models learn patterns from data to make predictions.
+
+Q6:
+Supervised learning uses labeled training data to train models for prediction.
+
+Q7:
+Unsupervised learning works with unlabeled data to discover patterns such as clusters.
+
+Q8:
+Overfitting occurs when a model memorizes the training data and does not generalize well to new data.
+
+Q9:
+Underfitting happens when a model is too simple to learn the data patterns.
+
+Q10:
+Classification predicts categories, while regression predicts continuous numerical values.
+
+Q11:
+A training dataset is used to train the model and help it learn patterns.
+
+Q12:
+A testing dataset is used to evaluate how well the trained model performs on unseen data.
+
+Q13:
+Deep learning uses multi-layer neural networks to learn representations from data.
+
+Q14:
+An artificial neural network contains neurons, layers, weights, and activation functions.
+
+Q15:
+Activation functions introduce non-linearity and help determine neuron outputs.
+
+Q16:
+Backpropagation calculates errors and updates weights using gradients to reduce loss.
+
+Q17:
+A convolutional neural network uses convolution filters to extract features from images.
+
+Q18:
+A recurrent neural network processes sequences and can keep memory of previous inputs.
+
+Q19:
+Gradient descent is an optimization algorithm that updates weights to minimize loss.
+
+Q20:
+Transfer learning reuses a pretrained model and fine-tunes it for a new task.
